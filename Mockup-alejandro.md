@@ -7,7 +7,4 @@
 ## Página en pantalla de teléfono
 - **Dimensiones:** `W 430 H 932`
 
-<div style="display: flex; justify-content: center;">
-    <img src="https://github.com/user-attachments/assets/6b837d2c-1a59-4616-b7cc-de25480036e7" alt="pantalla telefono" />
-</div>
-
+![pantalla telefono](https://github.com/user-attachments/assets/e2232770-2fdd-43b6-a1e5-86cfdb7a61aa)
