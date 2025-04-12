@@ -1,9 +1,10 @@
 # Mockup de la página
 
 ## Landing page en pantalla de computador
-- **Dimensiones:** `W 430 H 932`
+- **Dimensiones:** `W 1450 H 4247`
 ![Landing page](https://github.com/user-attachments/assets/29dd15b3-0826-45b9-9969-b02cad89e3b2)
 
 ## Página en pantalla de teléfono
-- **Dimensiones:** `W 1450 H 4247`
+- **Dimensiones:** `W 430 H 932`
+
 ![Pantalla teléfono](https://github.com/user-attachments/assets/6b837d2c-1a59-4616-b7cc-de25480036e7)
