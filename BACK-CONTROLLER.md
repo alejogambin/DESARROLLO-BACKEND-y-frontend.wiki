@@ -1,37 +1,37 @@
 ### Documentación: CiudadesController
-### El controlador CiudadesController es responsable de gestionar las operaciones relacionadas con las ciudades. Este archivo es parte de la arquitectura MVC (Modelo-Vista-Controlador) y utiliza el modelo Ciudades para interactuar con la base de datos.
+El controlador CiudadesController es responsable de gestionar las operaciones relacionadas con las ciudades. Este archivo es parte de la arquitectura MVC (Modelo-Vista-Controlador) y utiliza el modelo Ciudades para interactuar con la base de datos.
 
-### Descripción General
-### Archivo: [CiudadesControllers.php](vscode-file://vscode-app/c:/Users/frede/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)
-### Ubicación: base_datos/controllers/
-### Propósito: Proveer un método para listar las ciudades disponibles en la base de datos y devolverlas en formato JSON.
-### Dependencias
-### Este controlador depende del archivo models/Ciudades.php, que contiene la definición del modelo Ciudades. El modelo debe implementar el método getCiudades() para obtener los datos de las ciudades.
+* Descripción General
+1. Archivo: [CiudadesControllers.php](vscode-file://vscode-app/c:/Users/frede/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)
+2. Ubicación: base_datos/controllers/
+3. Propósito: Proveer un método para listar las ciudades disponibles en la base de datos y devolverlas en formato JSON.
+4. Dependencias
+5. Este controlador depende del archivo models/Ciudades.php, que contiene la definición del modelo Ciudades. El modelo debe implementar el método getCiudades() para obtener los datos de las ciudades.
 
-### Métodos
-### listar()
-### Descripción: Este método obtiene una lista de ciudades desde el modelo Ciudades y las devuelve en formato JSON.
-### Funcionamiento:
-### Crea una instancia del modelo Ciudades.
-### Llama al método getCiudades() del modelo para obtener los datos.
-### Convierte los datos obtenidos a formato JSON utilizando json_encode.
-### Imprime el resultado en formato JSON.
-### Uso: Este método es ideal para ser utilizado en APIs o peticiones AJAX.
-### Retorno: Devuelve un JSON con la lista de ciudades.
-### Ejemplo de Uso
-### A continuación, se muestra un ejemplo de cómo utilizar el controlador CiudadesController:
+* Métodos
+listar()
+Descripción: Este método obtiene una lista de ciudades desde el modelo Ciudades y las devuelve en formato JSON.
+Funcionamiento:
+Crea una instancia del modelo Ciudades.
+Llama al método getCiudades() del modelo para obtener los datos.
+Convierte los datos obtenidos a formato JSON utilizando json_encode.
+Imprime el resultado en formato JSON.**
+Uso: Este método es ideal para ser utilizado en APIs o peticiones AJAX.
+Retorno: Devuelve un JSON con la lista de ciudades.
+Ejemplo de Uso
+A continuación, se muestra un ejemplo de cómo utilizar el controlador CiudadesController:
 
 ![Captura de pantalla 2025-04-20 124358](https://github.com/user-attachments/assets/29539fd5-ddd3-4736-95dd-7f5173b4b971)
 
-### Requisitos
-### Modelo Ciudades: El archivo models/Ciudades.php debe existir y contener la clase Ciudades con el método getCiudades() implementado.
-### Formato de Retorno: El método getCiudades() debe devolver un array con los datos de las ciudades.
-### Notas
-### Este controlador está diseñado para ser simple y directo, ideal para aplicaciones que necesitan exponer datos de ciudades en formato JSON.
-### Se recomienda implementar manejo de errores en el método listar() para casos como:
-### El modelo no devuelve datos.
-### Ocurre un error en la base de datos.
-### Este archivo puede ser extendido para incluir más métodos relacionados con las ciudades, como agregar, editar o eliminar ciudades.
+Requisitos
+Modelo Ciudades: El archivo models/Ciudades.php debe existir y contener la clase Ciudades con el método getCiudades() implementado.
+Formato de Retorno: El método getCiudades() debe devolver un array con los datos de las ciudades.
+Notas
+Este controlador está diseñado para ser simple y directo, ideal para aplicaciones que necesitan exponer datos de ciudades en formato JSON.
+Se recomienda implementar manejo de errores en el método listar() para casos como:
+El modelo no devuelve datos.
+Ocurre un error en la base de datos.
+Este archivo puede ser extendido para incluir más métodos relacionados con las ciudades, como agregar, editar o eliminar ciudades.
 
 ![Captura de pantalla 2025-04-20 125616](https://github.com/user-attachments/assets/c6ed23f2-084b-4f15-b783-e0e58fe9b7ec)
 
