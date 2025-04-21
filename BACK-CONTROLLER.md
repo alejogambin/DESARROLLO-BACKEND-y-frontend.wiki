@@ -27,6 +27,8 @@ Este controlador gestiona las operaciones relacionadas con las ciudades. Permite
    * id (int): ID de la ciudad.
    * Retorno: JSON con un mensaje de éxito o error.
 
+![Captura de pantalla 2025-04-20 211542](https://github.com/user-attachments/assets/c9b8eb9f-c2b9-4ecc-94c0-16aec876c187)
+
 # NosotrosControllers.php
 Descripción
 Este controlador gestiona las operaciones relacionadas con la información de "Nosotros" (Misión y Visión). Permite listar, crear, actualizar y eliminar registros.
@@ -57,6 +59,8 @@ Este controlador gestiona las operaciones relacionadas con la información de "N
    * Parámetros esperados (JSON):
    * id (int): ID del registro.
    * Retorno: JSON con un mensaje de éxito o error.
+
+![Captura de pantalla 2025-04-20 211657](https://github.com/user-attachments/assets/95c22796-2b78-44dd-ae77-4ff889b75667)
 
 # ServiciosControllers.php
 Descripción
@@ -93,6 +97,9 @@ Este controlador gestiona las operaciones relacionadas con los servicios. Permit
    * id (int): ID del servicio.
    * Retorno: JSON con un mensaje de éxito o error.
 
+![Captura de pantalla 2025-04-20 211850](https://github.com/user-attachments/assets/9a5e99fb-88ff-4b88-b8c6-c32ab79346f3)
+
+
 # ServiciosCiudadesControllers.php
 Descripción
 Este controlador gestiona las relaciones entre servicios y ciudades. Permite listar, crear, actualizar y eliminar estas relaciones.
@@ -123,3 +130,5 @@ Este controlador gestiona las relaciones entre servicios y ciudades. Permite lis
    * Parámetros esperados (JSON):
    * id (int): ID de la relación.
    * Retorno: JSON con un mensaje de éxito o error.
+
+![Captura de pantalla 2025-04-20 211929](https://github.com/user-attachments/assets/311f5190-bd6d-4ec5-9206-e9f34b4003ac)
