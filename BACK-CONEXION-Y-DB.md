@@ -94,6 +94,9 @@ Este archivo actúa como el punto de entrada principal para la API. Gestiona las
 - **POST** `/index.php?api=servicios`
   - Crea un nuevo servicio (requiere datos en el cuerpo de la solicitud).
 
-![Captura de pantalla 2025-04-20 214050](https://github.com/user-attachments/assets/e9e27d64-5e85-41b3-8d83-3cf8a973c1a1)
+![Captura de pantalla 2025-04-20 214529](https://github.com/user-attachments/assets/14451f0f-df5d-4f9e-8c8c-93545960adc3)
+![Captura de pantalla 2025-04-20 214608](https://github.com/user-attachments/assets/a27abb76-8455-4a55-8991-a1b04ddbbade)
+![Captura de pantalla 2025-04-20 214631](https://github.com/user-attachments/assets/13191f4f-2563-4133-bc8f-2f70029daedd)
+
 
 ---
